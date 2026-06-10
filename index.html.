@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto Agrinho 2026</title>
+    <style>
+        /* Cores modernas e layout limpo */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f4;
+            color: #2e3d30;
+        }
+
+        .topo {
+            background-color: #1e5222;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .topo h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+
+        .topo p {
+            margin: 10px 0 0 0;
+            font-size: 1.1rem;
+            color: #a3e2a7;
+        }
+
+        .menu {
+            background-color: #143817;
+            text-align: center;
+            padding: 10px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .menu a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            font-weight: bold;
+            display: inline-block;
+        }
+
+        .menu a:hover {
+            background-color: #2e7d32;
+            border-radius: 5px;
+        }
+
+        .conteudo {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        .bloco {
+            background: white;
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            color: #1e5222;
+            border-bottom: 3px solid #81c784;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+
+        /* Estilo da Galeria de Fotos */
+        .grade-fotos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .foto-card {
+            background: #f9f9f9;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .foto-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .foto-card p {
+            padding: 10px;
+            margin: 0;
+            font-size: 0.9rem;
+            font-weight: bold;
+        }
+
+        /* Estilo do Quiz */
+        .caixa-quiz {
+            background-color: #e8f5e9;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 5px solid #2e7d32;
+        }
+
+        .opcao {
+            background: white;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 5px;
+            cursor: pointer;
+            border: 1px solid #c8e6c9;
+            display: block;
+        }
+
+        .opcao:hover {
+            background-color: #f1f8e9;
+        }
+
+        .botao-verificar {
+            background-color: #2e7d32;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 1rem;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        .botao-verificar:hover {
+            background-color: #143817;
+        }
+
+        #mensagem-resultado {
+            margin-top: 15px;
+            font-weight: bold;
+            padding: 10px;
+            border-radius: 5px;
+            display: none;
+        }
+
+        footer {
+            background-color: #143817;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="topo">
+        <h1>Agrinho: Agro Forte, Futuro Sustentável</h1>
+        <p>O Equilíbrio Perfeito entre Produção e Meio Ambiente</p>
+    </div>
+
+    <div class="menu">
+        <a href="#faep">FAEP e Agrinho</a>
+        <a href="#sustentabilidade">Sustentabilidade</a>
+        <a href="#defensivos">Agrotóxicos</a>
+        <a href="#galeria">Fotos do Campo</a>
+        <a href="#quiz">Testar Conhecimento</a>
+    </div>
+
+    <div class="conteudo">
+
+        <div class="bloco" id="faep">
+            <h2>A Força da FAEP e o Projeto Agrinho</h2>
+            <p>O <strong>Programa Agrinho</strong> é a maior iniciativa de responsabilidade social do <strong>Sistema FAEP/SENAR-PR</strong>. Há décadas, a Federação da Agricultura do Estado do Paraná trabalha para levar educação de qualidade, cidadania e consciência ecológica para as escolas públicas e particulares.</p>
+            <p>A FAEP mostra que o produtor rural não é um inimigo da natureza, mas sim o seu maior aliado. Através de treinamentos técnicos, a federação ensina o homem do campo a produzir alimentos para o mundo usando o mínimo de recursos naturais possíveis.</p>
+        </div>
+
+        <div class="bloco" id="sustentabilidade">
+            <h2>Equilíbrio: Produzir sem Destruir</h2>
+            <p>Hoje, o Agro Forte significa usar a tecnologia para proteger o meio ambiente. O equilíbrio acontece quando juntamos técnicas modernas com o respeito às leis ambientais:</p>
+            <ul>
+                <li><strong>Plantio Direto:</strong> A semente é plantada em cima da palha da colheita anterior. Isso protege o solo contra a chuva e evita a erosão.</li>
+                <li><strong>Preservação de Matas:</strong> O produtor protege as beiras de rios (APPs) para manter a água limpa e garantir a vida dos animais silvestres.</li>
+                <li><strong>Drones e GPS:</strong> Tratores guiados por computador aplicam água e nutrientes apenas no lugar certo, gerando desperdício zero.</li>
+            </ul>
+        </div>
+
+        <div class="bloco" id="defensivos">
+            <h2>Muita Leitura: O Uso Correto de Agrotóxicos</h2>
+            <p>Os agrotóxicos (também chamados de defensivos agrícolas) funcionam como os remédios das plantas. Se uma lavoura de soja ou milho for atacada por milhões de lagartas ou fungos, o alimento apodrece antes de chegar à sua mesa. Por isso, eles são importantes para garantir que haja comida para todos.</p>
+            <p><strong>Porém, o uso deve ser feito com responsabilidade máxima!</strong> O grande perigo está no excesso ou na aplicação errada. Veja como o agro sustentável resolve isso:</p>
+            
+            <p>1. <strong>Receita Obrigatória:</strong> Nenhum fazendeiro compra esses produtos sem a autorização e receita assinada por um Engenheiro Agrônomo.</p>
+            <p>2. <strong>EPI (Segurança do Trabalhador):</strong> Quem aplica o produto precisa usar roupas especiais (macacão impermeável, máscara e luvas) para proteger sua saúde.</p>
+            <p>3. <strong>Manejo Biológico:</strong> Hoje em dia, os produtores usam "insetos do bem" (como pequenas vespas ou joaninhas) para comer as pragas ruins, diminuindo muito o uso de produtos químicos.</p>
+            <p>4. <strong>Logística Reversa (Reciclagem):</strong> Depois que o produto acaba, as embalagens plásticas não podem ser jogadas no lixo comum. Elas são lavadas três vezes e devolvidas para postos de reciclagem oficiais. O Brasil é o país que mais recicla essas embalagens no mundo!</p>
+        </div>
+
+        <div class="bloco" id="galeria">
+            <h2>O Campo Real em Imagens</h2>
+            <p>Veja abaixo fotografias reais que ilustram a união entre a natureza e a produção rural:</p>
+            
+            <div class="grade-fotos">
+                <div class="foto-card">
+                    <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=500&q=80" alt="Campo Verde">
+                    <p>Lavoura Sustentável</p>
+                </div>
+                <div class="foto-card">
+                    <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad49f?auto=format&fit=crop&w=500&q=80" alt="Tecnologia">
+                    <p>Tecnologia e Monitoramento</p>
+                </div>
+                <div class="foto-card">
+                    <img src="https://images.unsplash.com/photo-1599599810769-bcde5a160d32?auto=format&fit=crop&w=500&q=80" alt="Plantação">
+                    <p>Cuidado com as Plantas</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="bloco" id="quiz">
+            <h2>Jogo do Conhecimento: Quiz Agrinho</h2>
+            <p>Teste o que você aprendeu para a apresentação de hoje!</p>
+            
+            <div class="caixa-quiz">
+                <p><strong>Qual é o país que lidera mundialmente a reciclagem e devolução correta de embalagens vazias de defensivos agrícolas?</strong></p>
+                
+                <label class="opcao">
+                    <input type="radio" name="pergunta1" value="errado"> Estados Unidos
+                </label>
+                <label class="opcao">
+                    <input type="radio" name="pergunta1" value="correto"> Brasil
+                </label>
+                <label class="opcao">
+                    <input type="radio" name="pergunta1" value="errado"> China
+                </label>
+
+                <button class="botao-verificar" onclick="checarResposta()">Verificar Resposta</button>
+                <div id="mensagem-resultado"></div>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 - Trabalho Escolar do Programa Agrinho / Sistema FAEP</p>
+    </footer>
+
+    <script {__security_and_privacy_filter_attributions__}="[]">
+        function checarResposta() {
+            const opcoes = document.getElementsByName("pergunta1");
+            let selecionado = "";
+            
+            for (let i = 0; i < opcoes.length; i++) {
+                if (opcoes[i].checked) {
+                    selecionado = opcoes[i].value;
+                }
+            }
+
+            const msg = document.getElementById("mensagem-resultado");
+            msg.style.display = "block";
+
+            if (selecionado === "correto") {
+                msg.style.backgroundColor = "#c8e6c9";
+                msg.style.color = "#2e7d32";
+                msg.innerHTML = "🎉 CORRETO! O Brasil recicla cerca de 94% das embalagens vazias através do Sistema Campo Limpo!";
+            } else if (selecionado === "") {
+                msg.style.backgroundColor = "#fff9c4";
+                msg.style.color = "#f57f17";
+                msg.innerHTML = "⚠️ Escolha uma alternativa antes de verificar!";
+            } else {
+                msg.style.backgroundColor = "#ffcdd2";
+                msg.style.color = "#c62828";
+                msg.innerHTML = "❌ Resposta errada. Dica: Nosso país é o grande exemplo mundial nessa reciclagem! Tente de novo.";
+            }
+        }
+    </script>
+</body>
+</html>
